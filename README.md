@@ -1,3 +1,1 @@
 # progettoTPSIT
-oh fak
-fuckmeharf
